@@ -1,0 +1,1906 @@
+{
+  "version": 7,
+  "updatedAt": "2026-12-05T01:30:00.000Z",
+  "site": {
+    "title": "Muhammad Syahrul Mubarak — Spatial Glassmorphism Portfolio",
+    "backdropImage": "assets/spatial/bg_studio.jpg",
+    "topbarAvatar": "image/profil.jpg",
+    "aboutPortrait": "image/profil.jpg",
+    "contactHeroImage": "assets/demos/library_live.png",
+    "heroSlideIds": [
+      "library-book",
+      "rekomendasi-ukm",
+      "we-care-you"
+    ],
+    "latestWorkIds": [
+      "my-story-book",
+      "library-book",
+      "rekomendasi-ukm",
+      "we-care-you",
+      "literise",
+      "certilap",
+      "cv-ai-assistant",
+      "forum-belajar-modul"
+    ],
+    "selectedHomeIds": [
+      "rekomendasi-ukm",
+      "we-care-you",
+      "literise",
+      "my-story-book"
+    ]
+  },
+  "profile": {
+    "name": "Muhammad Syahrul Mubarak",
+    "shortName": "Syahrul Mubarak",
+    "handle": "@syahrrulll",
+    "domain": "syahrrulll.github.io",
+    "role": "Computer Science Student · Web & AI Builder",
+    "shortRole": "Ilkom UHO · Builder",
+    "location": "Kendari, Sulawesi Tenggara · GMT+8 (WITA)",
+    "availability": "Open for Collaboration · 2026",
+    "email": "syahrulmubarak739@gmail.com",
+    "calendarUrl": "cal.com/syahrul · Free 30-Min Intro",
+    "avatarGithub": "assets/avatars/github.jpg",
+    "avatarLocal": "image/profil.jpg",
+    "portraitStudio": "image/profil.jpg",
+    "bioHeadline": "Mahasiswa Ilmu Komputer yang suka membangun aplikasi web, eksperimen AI, dan game.",
+    "bioBody": "Halo, saya Muhammad Syahrul Mubarak — mahasiswa Ilmu Komputer di Universitas Halu Oleo, Kendari. Saya senang mengeksplorasi teknologi baru lewat proyek nyata di GitHub: mulai dari aplikasi web Laravel & React, sistem rekomendasi berbasis AI/NLP, sistem pakar, hingga mini games dan tools produktivitas.",
+    "stats": [
+      {
+        "value": "28 Repo",
+        "label": "Proyek Publik di GitHub",
+        "tone": "emerald"
+      },
+      {
+        "value": "7 Sertifikat",
+        "label": "Akademik, Organisasi & Esports",
+        "tone": "violet"
+      },
+      {
+        "value": "10 Tools+",
+        "label": "Utilitas & Mini Games",
+        "tone": "white"
+      }
+    ],
+    "socials": [
+      {
+        "id": "github",
+        "label": "GitHub",
+        "handle": "@Syahrrulll",
+        "meta": "28 Repositori Publik",
+        "url": "https://github.com/Syahrrulll",
+        "avatar": "assets/avatars/github.jpg",
+        "accent": "#E5E7EB"
+      },
+      {
+        "id": "linkedin",
+        "label": "LinkedIn",
+        "handle": "Muhammad Syahrul Mubarak",
+        "meta": "Profil Profesional",
+        "url": "https://www.linkedin.com/in/muhammad-syahrul-mubarak-a06538355/",
+        "avatar": "assets/avatars/linkedin.jpg",
+        "accent": "#38BDF8"
+      },
+      {
+        "id": "instagram",
+        "label": "Instagram",
+        "handle": "@syahrrull1",
+        "meta": "Foto & Keseharian",
+        "url": "https://www.instagram.com/syahrrull1/",
+        "avatar": "image/profil.jpg",
+        "accent": "#F472B6"
+      },
+      {
+        "id": "youtube",
+        "label": "YouTube",
+        "handle": "Syahrul Official Gaming",
+        "meta": "Konten Gaming & Video",
+        "url": "https://www.youtube.com/@SyahrulOfficialGaming",
+        "avatar": "assets/avatars/youtube.jpg",
+        "accent": "#F87171"
+      },
+      {
+        "id": "tiktok",
+        "label": "TikTok",
+        "handle": "@syahrulofficial21",
+        "meta": "Klip Singkat & Gaming",
+        "url": "https://www.tiktok.com/@syahrulofficial21",
+        "avatar": "assets/avatars/tiktok.jpg",
+        "accent": "#2DD4BF"
+      },
+      {
+        "id": "discord",
+        "label": "Discord",
+        "handle": "syahrrull · Gubuk Syahrul",
+        "meta": "Komunitas & Mabar",
+        "url": "https://discord.gg/PhqzHDGggr",
+        "avatar": "assets/avatars/discord.png",
+        "accent": "#818CF8"
+      },
+      {
+        "id": "steam",
+        "label": "Steam",
+        "handle": "Kristo",
+        "meta": "Profil PC Gaming",
+        "url": "https://steamcommunity.com/profiles/76561199575736402/",
+        "avatar": "assets/avatars/steam.jpg",
+        "accent": "#60A5FA"
+      },
+      {
+        "id": "spotify",
+        "label": "Spotify",
+        "handle": "Kristo",
+        "meta": "Playlist Coding & Santai",
+        "url": "https://open.spotify.com/user/31udac44ommv3c2uhsayd5jdme44",
+        "avatar": "image/profil.jpg",
+        "accent": "#34D399"
+      },
+      {
+        "id": "saweria",
+        "label": "Saweria",
+        "handle": "syahrulofficial",
+        "meta": "Dukungan Karya",
+        "url": "https://saweria.co/syahrulofficial",
+        "avatar": "assets/avatars/saweria.jpg",
+        "accent": "#FBBF24"
+      }
+    ],
+    "extraSocials": [
+      {
+        "label": "TikTok",
+        "url": "https://www.tiktok.com/@syahrulofficial21"
+      },
+      {
+        "label": "Steam",
+        "url": "https://steamcommunity.com/profiles/76561199575736402/"
+      },
+      {
+        "label": "Spotify",
+        "url": "https://open.spotify.com/user/31udac44ommv3c2uhsayd5jdme44"
+      }
+    ],
+    "hardware": [
+      {
+        "label": "Laptop",
+        "value": "HP Victus Gaming 15-fa0xxx"
+      },
+      {
+        "label": "Keyboard",
+        "value": "MCHOSE Ace 60 Pro"
+      },
+      {
+        "label": "Mouse",
+        "value": "VortexSeries Inno X3"
+      },
+      {
+        "label": "Headset",
+        "value": "Eksa E900 Pro"
+      },
+      {
+        "label": "OS / Env",
+        "value": "Windows 11 + WSL2 (Ubuntu)"
+      }
+    ],
+    "gaming": [
+      {
+        "game": "Mobile Legends",
+        "detail": "Mythic Immortal · ID 174979424",
+        "accent": "#60A5FA"
+      },
+      {
+        "game": "Tekken 8",
+        "detail": "Juara 2 (2025) · Main Hwoarang",
+        "accent": "#F87171"
+      },
+      {
+        "game": "Valorant",
+        "detail": "Tactical FPS · Team Play",
+        "accent": "#FB7185"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "library-book",
+      "title": "Library Book: Katalog & Ekstraksi Metadata Buku",
+      "shortTitle": "Library Book",
+      "category": "Live Apps",
+      "categories": [
+        "Live Apps",
+        "Web App"
+      ],
+      "tags": [
+        "Web App",
+        "Metadata API",
+        "Vercel"
+      ],
+      "year": "2026",
+      "featured": true,
+      "isLive": true,
+      "badge": "Live Demo",
+      "tagline": "Sistem katalog perpustakaan modern dengan ekstraksi metadata buku instan yang terhubung ke basis data global dalam antarmuka gelap minimalis.",
+      "shortDesc": "Katalog perpustakaan modern & ekstraksi metadata buku.",
+      "image": "assets/demos/library_live.png",
+      "previewImages": [
+        "assets/demos/library_live.png",
+        "assets/demos/library_p2.png"
+      ],
+      "liveUrl": "https://library-book-sigma.vercel.app/",
+      "liveLabel": "Buka Live Demo ↗",
+      "repoUrl": "https://github.com/Syahrrulll/Library-Book",
+      "repoLabel": "Repo GitHub ↗",
+      "role": "Developer & UI Designer",
+      "team": "GitHub: Syahrrulll/Library-Book",
+      "deliverables": "Katalog Buku · Metadata Extractor · UI Minimalis",
+      "specTag": "Vercel Live · GitHub Open Source",
+      "kpis": [
+        {
+          "value": "Live",
+          "label": "Aktif di Vercel",
+          "color": "#34D399"
+        },
+        {
+          "value": "Instan",
+          "label": "Ekstraksi metadata buku",
+          "color": "#60A5FA"
+        },
+        {
+          "value": "Dark UI",
+          "label": "Kontras bersih & rapi",
+          "color": "#FBBF24"
+        },
+        {
+          "value": "GitHub",
+          "label": "Syahrrulll/Library-Book",
+          "color": "#C084FC"
+        }
+      ],
+      "challengeTitle": "Pencarian & Metadata Buku yang Cepat",
+      "challengeBody": "Mengubah pencarian koleksi dan detail metadata buku menjadi satu tampilan bersih yang cepat diakses tanpa antarmuka tabel yang rumit.",
+      "highlights": [
+        "Terhubung langsung ke API metadata buku global",
+        "Daftar buku terpopuler & pencarian instan",
+        "Source code tersedia publik di GitHub @Syahrrulll"
+      ],
+      "swatches": [
+        {
+          "hex": "#0B0B0D",
+          "token": "lib.obsidian"
+        },
+        {
+          "hex": "#FFFFFF",
+          "token": "lib.cta"
+        },
+        {
+          "hex": "#10B981",
+          "token": "lib.prod"
+        },
+        {
+          "hex": "#FB923C",
+          "token": "lib.hot"
+        },
+        {
+          "hex": "#71717A",
+          "token": "lib.muted"
+        }
+      ],
+      "deliverableSummary": "Online di library-book-sigma.vercel.app dengan kode sumber terbuka di github.com/Syahrrulll/Library-Book."
+    },
+    {
+      "id": "rekomendasi-ukm",
+      "title": "UHO AI-Recommend: Sistem Rekomendasi UKM Mahasiswa",
+      "shortTitle": "Rekomendasi UKM AI",
+      "category": "AI & Data",
+      "categories": [
+        "Live Apps",
+        "AI & Data"
+      ],
+      "tags": [
+        "NLP",
+        "Gemini LLM",
+        "Vercel"
+      ],
+      "year": "2026",
+      "featured": true,
+      "isLive": true,
+      "badge": "Live AI Demo",
+      "tagline": "Aplikasi web cerdas untuk membantu mahasiswa Universitas Halu Oleo menemukan Unit Kegiatan Mahasiswa (UKM) yang paling sesuai dengan minat dan bakat menggunakan NLP & Gemini LLM.",
+      "shortDesc": "Rekomendasi UKM UHO berbasis NLP & Google Gemini LLM.",
+      "image": "assets/demos/rekomendasi_ukm_live.png",
+      "previewImages": [
+        "assets/demos/rekomendasi_ukm_live.png",
+        "assets/demos/rekomendasi_ukm_p2.png"
+      ],
+      "liveUrl": "https://sistem-rekomendasi-ukm-berdasarkan.vercel.app/",
+      "liveLabel": "Buka Live AI Demo ↗",
+      "repoUrl": "https://github.com/Syahrrulll/Rekomendasi-UKM-Berdasarkan-Minat-Mahasiswa",
+      "repoLabel": "Repo GitHub ↗",
+      "role": "AI & Web Developer",
+      "team": "GitHub: Rekomendasi-UKM-Berdasarkan-Minat-Mahasiswa",
+      "deliverables": "NLP Input · Gemini LLM · Katalog UKM UHO",
+      "specTag": "AI / NLP · Vercel Live",
+      "kpis": [
+        {
+          "value": "Live",
+          "label": "Aktif di Vercel",
+          "color": "#34D399"
+        },
+        {
+          "value": "NLP",
+          "label": "Analisis teks minat bebas",
+          "color": "#60A5FA"
+        },
+        {
+          "value": "Gemini",
+          "label": "Integrasi LLM cerdas",
+          "color": "#C084FC"
+        },
+        {
+          "value": "UHO",
+          "label": "Katalog UKM kampus",
+          "color": "#FBBF24"
+        }
+      ],
+      "challengeTitle": "Memetakan Minat Mahasiswa ke UKM yang Tepat",
+      "challengeBody": "Mahasiswa baru sering bingung memilih UKM dari daftar panjang. Dengan NLP & Gemini LLM, mereka cukup menuliskan hobi/minat secara natural untuk mendapat rekomendasi terarah.",
+      "highlights": [
+        "Input profil jurusan, angkatan, dan deskripsi hobi natural",
+        "Dukungan analisis Natural Language Processing (NLP)",
+        "Katalog UKM & dashboard rekomendasi responsif"
+      ],
+      "swatches": [
+        {
+          "hex": "#0A1022",
+          "token": "ukm.navy"
+        },
+        {
+          "hex": "#38BDF8",
+          "token": "ukm.sky"
+        },
+        {
+          "hex": "#818CF8",
+          "token": "ukm.indigo"
+        },
+        {
+          "hex": "#E2E8F0",
+          "token": "ukm.text"
+        },
+        {
+          "hex": "#1E293B",
+          "token": "ukm.card"
+        }
+      ],
+      "deliverableSummary": "Online di sistem-rekomendasi-ukm-berdasarkan.vercel.app dan tersedia di GitHub @Syahrrulll."
+    },
+    {
+      "id": "we-care-you",
+      "title": "We Care You: Mental & Mood Tracker Harian",
+      "shortTitle": "We Care You",
+      "category": "Live Apps",
+      "categories": [
+        "Live Apps",
+        "Web App"
+      ],
+      "tags": [
+        "Laravel Blade",
+        "HealthTech",
+        "Vercel"
+      ],
+      "year": "2026",
+      "featured": true,
+      "isLive": true,
+      "badge": "Live Demo",
+      "tagline": "Aplikasi peduli kesehatan mental (Website Project dari FK) dengan mood tracker harian, kuis refleksi, terapi relaksasi, dan panduan dukungan diri.",
+      "shortDesc": "Aplikasi kesehatan mental, mood tracker & kuis harian.",
+      "image": "assets/demos/wecare_live.png",
+      "previewImages": [
+        "assets/demos/wecare_live.png",
+        "assets/demos/wecare_p2.png"
+      ],
+      "liveUrl": "https://we-care-you.vercel.app/",
+      "liveLabel": "Buka Live Demo ↗",
+      "repoUrl": "https://github.com/Syahrrulll/WeCareYou",
+      "repoLabel": "Repo GitHub ↗",
+      "role": "Web Developer & UI Designer",
+      "team": "Kolaborasi Proyek FK · GitHub: WeCareYou",
+      "deliverables": "Mood Tracker · Kuis · Terapi · Hubungi",
+      "specTag": "HealthTech · Vercel Live",
+      "kpis": [
+        {
+          "value": "Live",
+          "label": "Aktif di Vercel",
+          "color": "#34D399"
+        },
+        {
+          "value": "5 Mood",
+          "label": "Validasi perasaan harian",
+          "color": "#FB7185"
+        },
+        {
+          "value": "4 Menu",
+          "label": "Beranda, Kuis, Terapi, Kontak",
+          "color": "#FBBF24"
+        },
+        {
+          "value": "GitHub",
+          "label": "Syahrrulll/WeCareYou",
+          "color": "#60A5FA"
+        }
+      ],
+      "challengeTitle": "Pengalaman Refleksi Diri yang Hangat",
+      "challengeBody": "Menghadirkan antarmuka pemeriksaan suasana hati harian yang ceria, tidak kaku, dan mendorong pengguna rutin mengecek kondisi mentalnya.",
+      "highlights": [
+        "Mood tracker 5 skala dengan pemeriksaan harian cepat",
+        "Halaman kuis kesehatan mental & rekomendasi terapi",
+        "Antarmuka hangat dan ramah pengguna di desktop & mobile"
+      ],
+      "swatches": [
+        {
+          "hex": "#FB7185",
+          "token": "care.coral"
+        },
+        {
+          "hex": "#F59E0B",
+          "token": "care.amber"
+        },
+        {
+          "hex": "#38BDF8",
+          "token": "care.calm"
+        },
+        {
+          "hex": "#34D399",
+          "token": "care.happy"
+        },
+        {
+          "hex": "#FFF7ED",
+          "token": "care.surface"
+        }
+      ],
+      "deliverableSummary": "Online di we-care-you.vercel.app dengan repositori publik di github.com/Syahrrulll/WeCareYou."
+    },
+    {
+      "id": "literise",
+      "title": "Literise: Misi Literasi Digital & Lawan Hoax",
+      "shortTitle": "Literise",
+      "category": "Live Apps",
+      "categories": [
+        "Live Apps",
+        "Web App"
+      ],
+      "tags": [
+        "Laravel Blade",
+        "Gamifikasi",
+        "Vercel"
+      ],
+      "year": "2026",
+      "featured": false,
+      "isLive": true,
+      "badge": "Live Demo",
+      "tagline": "Platform literasi digital interaktif berbasis misi baca harian, permainan mengasah kejelian melawan hoax, dan sistem pengumpulan badge.",
+      "shortDesc": "Platform literasi digital, misi baca harian & anti-hoax.",
+      "image": "assets/demos/literise_live.png",
+      "previewImages": [
+        "assets/demos/literise_live.png",
+        "assets/demos/literise_p2.png"
+      ],
+      "liveUrl": "https://literise.vercel.app/",
+      "liveLabel": "Buka Live Demo ↗",
+      "repoUrl": "https://github.com/Syahrrulll/Literise",
+      "repoLabel": "Repo GitHub ↗",
+      "role": "Full Stack & UI Developer",
+      "team": "GitHub: Syahrrulll/Literise",
+      "deliverables": "Misi Baca · Permainan Anti-Hoax · Sistem Badge",
+      "specTag": "EdTech · Vercel Live",
+      "kpis": [
+        {
+          "value": "Live",
+          "label": "Aktif di Vercel",
+          "color": "#34D399"
+        },
+        {
+          "value": "Misi",
+          "label": "Tantangan baca harian",
+          "color": "#C084FC"
+        },
+        {
+          "value": "Anti-Hoax",
+          "label": "Permainan literasi kritis",
+          "color": "#F472B6"
+        },
+        {
+          "value": "GitHub",
+          "label": "Syahrrulll/Literise",
+          "color": "#60A5FA"
+        }
+      ],
+      "challengeTitle": "Membuat Literasi Terasa Seperti Permainan",
+      "challengeBody": "Membiasakan literasi digital dan pengecekan fakta lewat tampilan penuh warna, misi harian, dan penghargaan badge yang memotivasi.",
+      "highlights": [
+        "Misi baca harian & permainan literasi anti-hoax",
+        "Sistem akun pengguna & koleksi badge pencapaian",
+        "Deploy live di literise.vercel.app"
+      ],
+      "swatches": [
+        {
+          "hex": "#6D28D9",
+          "token": "lit.violet"
+        },
+        {
+          "hex": "#EC4899",
+          "token": "lit.pink"
+        },
+        {
+          "hex": "#A78BFA",
+          "token": "lit.lavender"
+        },
+        {
+          "hex": "#F5F3FF",
+          "token": "lit.wave"
+        },
+        {
+          "hex": "#1E1B4B",
+          "token": "lit.deep"
+        }
+      ],
+      "deliverableSummary": "Online di literise.vercel.app dengan kode sumber di github.com/Syahrrulll/Literise."
+    },
+    {
+      "id": "forum-belajar-modul",
+      "title": "Forum Belajar: Platform Modul & Tugas ADPL",
+      "shortTitle": "Forum Belajar",
+      "category": "Live Apps",
+      "categories": [
+        "Live Apps",
+        "Web App"
+      ],
+      "tags": [
+        "EdTech",
+        "HTML/CSS/JS"
+      ],
+      "year": "2025",
+      "featured": false,
+      "isLive": true,
+      "badge": "Live Lokal",
+      "tagline": "Platform pembelajaran online interaktif (proyek ADPL) dengan katalog modul terstruktur, pelacakan progres, dan halaman pengumpulan tugas.",
+      "shortDesc": "Platform modul pembelajaran & pengumpulan tugas interaktif.",
+      "image": "assets/demos/modul_home.png",
+      "previewImages": [
+        "assets/demos/modul_list.png",
+        "assets/demos/modul_tugas.png"
+      ],
+      "liveUrl": "Modul/index.html",
+      "liveLabel": "Buka Forum Belajar ↗",
+      "role": "Frontend & UI Developer (ADPL)",
+      "team": "Kelompok 3 ADPL · Ilkom UHO",
+      "deliverables": "Beranda · Katalog Modul · Sistem Tugas",
+      "specTag": "EdTech · Modul/index.html",
+      "kpis": [
+        {
+          "value": "3 Halaman",
+          "label": "Beranda, Modul & Tugas",
+          "color": "#34D399"
+        },
+        {
+          "value": "Live",
+          "label": "Langsung dapat dibuka",
+          "color": "#60A5FA"
+        },
+        {
+          "value": "4 Modul",
+          "label": "HTML/CSS, UI/UX, DB, Data",
+          "color": "#FBBF24"
+        },
+        {
+          "value": "Progress",
+          "label": "Pelacakan deadline tugas",
+          "color": "#C084FC"
+        }
+      ],
+      "challengeTitle": "Pembelajaran Terstruktur & Monitoring Tugas",
+      "challengeBody": "Menyatukan daftar modul perkuliahan, status penyelesaian, dan daftar tugas dengan prioritas deadline dalam antarmuka bersih.",
+      "highlights": [
+        "Katalog modul interaktif lengkap dengan status progres",
+        "Dashboard tugas dengan indikator prioritas & deadline",
+        "Tersedia langsung di folder Modul/ pada repo ini"
+      ],
+      "swatches": [
+        {
+          "hex": "#2563EB",
+          "token": "edu.primary"
+        },
+        {
+          "hex": "#10B981",
+          "token": "edu.done"
+        },
+        {
+          "hex": "#F59E0B",
+          "token": "edu.active"
+        },
+        {
+          "hex": "#0F172A",
+          "token": "edu.navy"
+        },
+        {
+          "hex": "#F8FAFC",
+          "token": "edu.surface"
+        }
+      ],
+      "deliverableSummary": "Dapat dibuka langsung dari Modul/index.html dan terhubung di halaman Sertifikat & Modul."
+    },
+    {
+      "id": "my-story-book",
+      "title": "My Story Book: Aplikasi Memori, Jadwal & Kapsul Waktu",
+      "shortTitle": "My Story Book",
+      "category": "Mobile App",
+      "categories": [
+        "Live Apps",
+        "Mobile App",
+        "GitHub Repo"
+      ],
+      "tags": [
+        "React + Capacitor",
+        "Android & Desktop",
+        "Framer Motion"
+      ],
+      "year": "2026",
+      "featured": true,
+      "isLive": true,
+      "badge": "APK & GitHub",
+      "tagline": "Aplikasi pencatat momen, catatan cepat, jadwal mingguan, pengingat alarm presisi, dan kapsul waktu lintas platform (Android Capacitor & Windows Electron) dengan sinkronisasi widget native.",
+      "shortDesc": "Aplikasi kenangan, jadwal, kapsul waktu & widget Android.",
+      "image": "assets/demos/mystory_live.png",
+      "previewImages": [
+        "assets/demos/mystory_light.png",
+        "assets/demos/mystory_timeline.png"
+      ],
+      "liveUrl": "https://drive.google.com/file/d/1bw2QqTgf9An1Ran8Nz6poH3LWrD8lXaY/view?usp=drive_link",
+      "liveLabel": "Download APK ↗",
+      "repoUrl": "https://github.com/Syahrrulll/Memorry-Apps",
+      "repoLabel": "Repo GitHub ↗",
+      "role": "Mobile & Desktop App Developer",
+      "team": "GitHub: Syahrrulll/Memorry-Apps",
+      "deliverables": "Android APK · Widget Native · Electron Desktop",
+      "specTag": "React 19 · Capacitor 8 · v1.0.5",
+      "kpis": [
+        {
+          "value": "v1.0.5",
+          "label": "Android APK & Electron",
+          "color": "#34D399"
+        },
+        {
+          "value": "Widget",
+          "label": "Sinkronisasi widget Android",
+          "color": "#60A5FA"
+        },
+        {
+          "value": "7 Fitur",
+          "label": "Momen, Jadwal, Kapsul, Musik",
+          "color": "#FBBF24"
+        },
+        {
+          "value": "GitHub",
+          "label": "Syahrrulll/Memorry-Apps",
+          "color": "#C084FC"
+        }
+      ],
+      "challengeTitle": "Ruang Personal untuk Cerita, Jadwal & Pengingat",
+      "challengeBody": "Menggabungkan pencatatan kenangan bergambar, catatan cepat, jadwal kuliah/kegiatan, pengingat alarm presisi, pemutar musik lokal, serta kapsul waktu dalam satu aplikasi privat lintas perangkat.",
+      "highlights": [
+        "Dashboard sapaan adaptif mood, mode gelap/terang & pemutar musik lokal",
+        "Sinkronisasi instan ke Widget Android, alarm tugas & crop foto rasio bebas",
+        "Kode sumber terbuka di github.com/Syahrrulll/Memorry-Apps & paket APK"
+      ],
+      "swatches": [
+        {
+          "hex": "#1E1B4B",
+          "token": "story.night"
+        },
+        {
+          "hex": "#A855F7",
+          "token": "story.purple"
+        },
+        {
+          "hex": "#6366F1",
+          "token": "story.indigo"
+        },
+        {
+          "hex": "#F59E0B",
+          "token": "story.streak"
+        },
+        {
+          "hex": "#F8FAFC",
+          "token": "story.light"
+        }
+      ],
+      "deliverableSummary": "Tersedia sebagai APK Android via Google Drive dengan kode sumber lengkap di github.com/Syahrrulll/Memorry-Apps."
+    },
+    {
+      "id": "certilap",
+      "title": "CertiLap: Sistem Pakar Diagnosa Hardware Laptop",
+      "shortTitle": "CertiLap",
+      "category": "AI & Data",
+      "categories": [
+        "AI & Data",
+        "GitHub Repo"
+      ],
+      "tags": [
+        "Laravel",
+        "Certainty Factor",
+        "Sistem Pakar"
+      ],
+      "year": "2026",
+      "featured": false,
+      "isLive": false,
+      "badge": "GitHub · Terbaru",
+      "tagline": "Aplikasi sistem pakar diagnosa kerusakan komponen laptop dan PC berbasis metode Certainty Factor (CF) lengkap dengan perhitungan tingkat keyakinan dan solusi perbaikan.",
+      "shortDesc": "Sistem pakar diagnosa kerusakan laptop (Certainty Factor).",
+      "image": "assets/demos/github_certilap.png",
+      "previewImages": [
+        "assets/demos/github_certilap.png",
+        "assets/demos/github_certilap_p2.png"
+      ],
+      "liveUrl": "https://github.com/Syahrrulll/CertiLap",
+      "liveLabel": "Lihat Repo GitHub ↗",
+      "role": "Developer · Sistem Pakar",
+      "team": "GitHub: Syahrrulll/CertiLap",
+      "deliverables": "Engine Certainty Factor · Basis Pengetahuan · Laravel UI",
+      "specTag": "Laravel Blade · Nov 2026",
+      "kpis": [
+        {
+          "value": "CF Engine",
+          "label": "Metode Certainty Factor",
+          "color": "#38BDF8"
+        },
+        {
+          "value": "Laravel",
+          "label": "Arsitektur MVC + Blade",
+          "color": "#F87171"
+        },
+        {
+          "value": "Diagnosa",
+          "label": "Persentase keyakinan akurat",
+          "color": "#34D399"
+        },
+        {
+          "value": "Nov 2026",
+          "label": "Repo terbaru di GitHub",
+          "color": "#FBBF24"
+        }
+      ],
+      "challengeTitle": "Mengubah Gejala Hardware Jadi Diagnosa Terukur",
+      "challengeBody": "Pengguna awam kesulitan mengidentifikasi sumber kerusakan laptop (RAM, GPU, SSD, daya). CertiLap mengombinasikan bobot gejala menggunakan Certainty Factor untuk memberi diagnosa & langkah penanganan awal.",
+      "highlights": [
+        "Perhitungan kombinasi bobot gejala Certainty Factor otomatis",
+        "Daftar gejala terstruktur untuk komponen utama laptop & PC",
+        "Rekomendasi tindakan perbaikan langsung setelah diagnosa"
+      ],
+      "swatches": [
+        {
+          "hex": "#38BDF8",
+          "token": "cf.cyan"
+        },
+        {
+          "hex": "#10B981",
+          "token": "cf.match"
+        },
+        {
+          "hex": "#0A0C12",
+          "token": "cf.dark"
+        },
+        {
+          "hex": "#F59E0B",
+          "token": "cf.warn"
+        },
+        {
+          "hex": "#E5E7EB",
+          "token": "cf.text"
+        }
+      ],
+      "deliverableSummary": "Kode sumber lengkap tersedia di github.com/Syahrrulll/CertiLap."
+    },
+    {
+      "id": "cv-ai-assistant",
+      "title": "AI Career Assistant: Optimalisasi CV & Wawancara",
+      "shortTitle": "CV AI Assistant",
+      "category": "AI & Data",
+      "categories": [
+        "AI & Data",
+        "GitHub Repo"
+      ],
+      "tags": [
+        "Laravel",
+        "AI Assistant",
+        "ATS CV"
+      ],
+      "year": "2026",
+      "featured": false,
+      "isLive": false,
+      "badge": "GitHub Repo",
+      "tagline": "Platform web berbasis AI untuk membantu pelamar kerja mengoptimalkan isi CV agar ramah ATS serta berlatih simulasi wawancara kerja secara interaktif.",
+      "shortDesc": "Optimalisasi CV & simulasi wawancara kerja berbasis AI.",
+      "image": "assets/demos/github_cv_ai.png",
+      "previewImages": [
+        "assets/demos/github_cv_ai.png",
+        "assets/demos/github_cv_ai_p2.png"
+      ],
+      "liveUrl": "https://github.com/Syahrrulll/CV_AI_Assistant",
+      "liveLabel": "Lihat Repo GitHub ↗",
+      "role": "Full Stack AI Developer",
+      "team": "GitHub: Syahrrulll/CV_AI_Assistant",
+      "deliverables": "CV Analyzer · ATS Feedback · Interview Simulator",
+      "specTag": "Laravel + AI · Jul 2026",
+      "kpis": [
+        {
+          "value": "ATS",
+          "label": "Evaluasi kata kunci CV",
+          "color": "#A78BFA"
+        },
+        {
+          "value": "Simulasi",
+          "label": "Latihan wawancara AI",
+          "color": "#38BDF8"
+        },
+        {
+          "value": "Laravel",
+          "label": "Fullstack web app",
+          "color": "#34D399"
+        },
+        {
+          "value": "Open",
+          "label": "Tersedia di GitHub",
+          "color": "#FBBF24"
+        }
+      ],
+      "challengeTitle": "Mempersiapkan Pelamar Kerja Lebih Terarah",
+      "challengeBody": "Banyak mahasiswa tingkat akhir dan fresh graduate belum memahami standar CV ATS dan pola pertanyaan wawancara. Aplikasi ini memberi umpan balik otomatis berbasis AI.",
+      "highlights": [
+        "Skoring struktur CV dan rekomendasi perbaikan poin pencapaian",
+        "Simulasi pertanyaan wawancara teknis & HRD interaktif",
+        "Dibangun dengan Laravel Blade dan integrasi API AI"
+      ],
+      "swatches": [
+        {
+          "hex": "#A78BFA",
+          "token": "ai.violet"
+        },
+        {
+          "hex": "#10B981",
+          "token": "ai.score"
+        },
+        {
+          "hex": "#38BDF8",
+          "token": "ai.sky"
+        },
+        {
+          "hex": "#0A0C12",
+          "token": "ai.bg"
+        },
+        {
+          "hex": "#F59E0B",
+          "token": "ai.tip"
+        }
+      ],
+      "deliverableSummary": "Repositori publik tersedia di github.com/Syahrrulll/CV_AI_Assistant."
+    },
+    {
+      "id": "kasir-bulutangkis",
+      "title": "Kasir Bulutangkis: Aplikasi POS (Python Flask)",
+      "shortTitle": "Kasir Bulutangkis",
+      "category": "GitHub Repo",
+      "categories": [
+        "Web App",
+        "GitHub Repo"
+      ],
+      "tags": [
+        "Python Flask",
+        "POS",
+        "Kasir"
+      ],
+      "year": "2026",
+      "featured": false,
+      "isLive": false,
+      "badge": "GitHub Repo",
+      "tagline": "Aplikasi Point-of-Sale (POS) berbasis Python Flask untuk penyewaan lapangan & perlengkapan bulutangkis dengan keranjang belanja dinamis dan diskon fleksibel 0–25%.",
+      "shortDesc": "Aplikasi kasir lapangan & alat bulutangkis (Python Flask).",
+      "image": "assets/demos/github_kasir.png",
+      "previewImages": [
+        "assets/demos/github_kasir.png",
+        "assets/demos/github_kasir_p2.png"
+      ],
+      "liveUrl": "https://github.com/Syahrrulll/Kasir-Bulutangkis",
+      "liveLabel": "Lihat Repo GitHub ↗",
+      "role": "Backend & Web Developer",
+      "team": "GitHub: Syahrrulll/Kasir-Bulutangkis",
+      "deliverables": "Flask Backend · Keranjang Dinamis · Diskon & Struk",
+      "specTag": "Python Flask · Oct 2026",
+      "kpis": [
+        {
+          "value": "Flask",
+          "label": "Backend Python ringan",
+          "color": "#34D399"
+        },
+        {
+          "value": "0–25%",
+          "label": "Perhitungan diskon fleksibel",
+          "color": "#FBBF24"
+        },
+        {
+          "value": "POS",
+          "label": "Keranjang & cetak struk",
+          "color": "#38BDF8"
+        },
+        {
+          "value": "Oct 2026",
+          "label": "Repositori GitHub aktif",
+          "color": "#C084FC"
+        }
+      ],
+      "challengeTitle": "Transaksi Kasir Cepat Tanpa Salah Hitung",
+      "challengeBody": "Mencatat sewa lapangan per jam, penjualan shuttlecock, dan potongan member secara manual rawan keliru. Aplikasi Flask ini mengotomatiskan seluruh kalkulasi transaksi.",
+      "highlights": [
+        "Keranjang belanja dinamis (tambah, ubah jumlah, hapus item)",
+        "Perhitungan diskon 0%–25% dan kembalian otomatis",
+        "Kode sumber rapi di GitHub @Syahrrulll"
+      ],
+      "swatches": [
+        {
+          "hex": "#10B981",
+          "token": "pos.emerald"
+        },
+        {
+          "hex": "#F59E0B",
+          "token": "pos.discount"
+        },
+        {
+          "hex": "#0A0C12",
+          "token": "pos.dark"
+        },
+        {
+          "hex": "#171B28",
+          "token": "pos.card"
+        },
+        {
+          "hex": "#E2E8F0",
+          "token": "pos.text"
+        }
+      ],
+      "deliverableSummary": "Kode sumber lengkap tersedia di github.com/Syahrrulll/Kasir-Bulutangkis."
+    },
+    {
+      "id": "pencarian-suara",
+      "title": "Pencarian Berkas Suara: Speech-to-Text & Cosine Similarity",
+      "shortTitle": "Pencarian Berkas Suara",
+      "category": "AI & Data",
+      "categories": [
+        "AI & Data",
+        "GitHub Repo"
+      ],
+      "tags": [
+        "Speech-to-Text",
+        "Cosine Similarity",
+        "TF-IDF"
+      ],
+      "year": "2026",
+      "featured": false,
+      "isLive": false,
+      "badge": "Riset Ilkom",
+      "tagline": "Implementasi Speech-to-Text dan algoritma Cosine Similarity untuk sistem pencarian dokumen administrasi berbasis perintah suara pada institusi pendidikan daerah.",
+      "shortDesc": "Pencarian dokumen suara dengan STT & Cosine Similarity.",
+      "image": "assets/demos/github_voice_search.png",
+      "previewImages": [
+        "assets/demos/github_voice_search.png",
+        "assets/demos/github_voice_search_p2.png"
+      ],
+      "liveUrl": "https://github.com/Syahrrulll/pencarian-berkas-berbasis-suara",
+      "liveLabel": "Lihat Repo GitHub ↗",
+      "role": "Researcher & Developer",
+      "team": "Program Sarjana S1 Ilmu Komputer",
+      "deliverables": "Voice Query · TF-IDF Ranking · Cosine Similarity",
+      "specTag": "NLP & Information Retrieval · Jun 2026",
+      "kpis": [
+        {
+          "value": "STT",
+          "label": "Perintah suara real-time",
+          "color": "#FBBF24"
+        },
+        {
+          "value": "Cosine",
+          "label": "Ranking kemiripan dokumen",
+          "color": "#34D399"
+        },
+        {
+          "value": "TF-IDF",
+          "label": "Pembobotan kata kunci",
+          "color": "#38BDF8"
+        },
+        {
+          "value": "S1 Ilkom",
+          "label": "Proyek riset akademik",
+          "color": "#C084FC"
+        }
+      ],
+      "challengeTitle": "Menemukan Dokumen Administrasi Lewat Suara",
+      "challengeBody": "Pencarian arsip surat secara manual di folder administrasi memakan waktu. Sistem ini mengubah perintah suara menjadi teks lalu mengurutkan berkas paling relevan dengan Cosine Similarity.",
+      "highlights": [
+        "Input perintah suara berbahasa Indonesia (Speech-to-Text)",
+        "Perhitungan kemiripan vektor dokumen dengan TF-IDF & Cosine Similarity",
+        "Dokumentasi & kode sumber tersedia di GitHub"
+      ],
+      "swatches": [
+        {
+          "hex": "#F59E0B",
+          "token": "stt.amber"
+        },
+        {
+          "hex": "#10B981",
+          "token": "stt.match"
+        },
+        {
+          "hex": "#38BDF8",
+          "token": "stt.sky"
+        },
+        {
+          "hex": "#0A0C12",
+          "token": "stt.dark"
+        },
+        {
+          "hex": "#A78BFA",
+          "token": "stt.fast"
+        }
+      ],
+      "deliverableSummary": "Tersedia di github.com/Syahrrulll/pencarian-berkas-berbasis-suara."
+    },
+    {
+      "id": "smart-assets",
+      "title": "Smart Assets & Sistem Inventaris QR Code",
+      "shortTitle": "Smart Assets QR",
+      "category": "GitHub Repo",
+      "categories": [
+        "Web App",
+        "GitHub Repo"
+      ],
+      "tags": [
+        "Laravel",
+        "Tailwind CSS",
+        "QR Code"
+      ],
+      "year": "2026",
+      "featured": false,
+      "isLive": false,
+      "badge": "GitHub Repo",
+      "tagline": "Aplikasi manajemen siklus hidup aset fisik & pencatatan inventaris organisasi berbasis pemindaian QR Code menggunakan Laravel dan Tailwind CSS.",
+      "shortDesc": "Manajemen aset & pelacakan inventaris berbasis QR Code.",
+      "image": "assets/demos/github_smart_assets.png",
+      "previewImages": [
+        "assets/demos/github_smart_assets.png",
+        "assets/demos/github_smart_assets_p2.png"
+      ],
+      "liveUrl": "https://github.com/Syahrrulll/Smart_Assets",
+      "liveLabel": "Lihat Repo GitHub ↗",
+      "role": "Full Stack Developer",
+      "team": "GitHub: Smart_Assets & Sistem_Inventaris_QR",
+      "deliverables": "Asset Registry · Label QR · Monitoring Kondisi",
+      "specTag": "Laravel & Tailwind · May 2026",
+      "kpis": [
+        {
+          "value": "QR Code",
+          "label": "Pelacakan aset cepat",
+          "color": "#22D3EE"
+        },
+        {
+          "value": "Laravel",
+          "label": "Backend & Blade UI",
+          "color": "#34D399"
+        },
+        {
+          "value": "Lifecycle",
+          "label": "Status kondisi & perawatan",
+          "color": "#FBBF24"
+        },
+        {
+          "value": "GitHub",
+          "label": "Syahrrulll/Smart_Assets",
+          "color": "#C084FC"
+        }
+      ],
+      "challengeTitle": "Inventaris Aset Fisik yang Mudah Dilacak",
+      "challengeBody": "Pendataan aset barang menggunakan spreadsheet sering tidak sinkron dengan kondisi lapangan. Dengan label QR Code unik di tiap barang, pengecekan status menjadi instan.",
+      "highlights": [
+        "Registrasi aset lengkap dengan pembuatan label QR otomatis",
+        "Pemantauan status kondisi barang (baik, terpasang, servis)",
+        "Kode sumber terbuka di GitHub @Syahrrulll"
+      ],
+      "swatches": [
+        {
+          "hex": "#22D3EE",
+          "token": "qr.cyan"
+        },
+        {
+          "hex": "#10B981",
+          "token": "qr.good"
+        },
+        {
+          "hex": "#F59E0B",
+          "token": "qr.service"
+        },
+        {
+          "hex": "#0A0C12",
+          "token": "qr.dark"
+        },
+        {
+          "hex": "#E2E8F0",
+          "token": "qr.text"
+        }
+      ],
+      "deliverableSummary": "Repositori publik tersedia di github.com/Syahrrulll/Smart_Assets dan Sistem_Inventaris_Berbasis_QR_Code."
+    },
+    {
+      "id": "meambo-id",
+      "title": "Meambo.id: Portal Kelurahan Tipulu (Arsip)",
+      "shortTitle": "Meambo.id (Arsip)",
+      "category": "Arsip",
+      "categories": [
+        "Web App",
+        "Arsip"
+      ],
+      "tags": [
+        "E-Government",
+        "Web Portal",
+        "Arsip"
+      ],
+      "year": "2024",
+      "featured": false,
+      "isLive": false,
+      "badge": "Arsip · Offline",
+      "tagline": "Arsip proyek portal informasi pelayanan warga Kelurahan Tipulu, Kecamatan Kendari Barat (domain saat ini sudah tidak aktif).",
+      "shortDesc": "Arsip portal informasi Kelurahan Tipulu (domain offline).",
+      "image": "assets/demos/meambo_live.png",
+      "previewImages": [
+        "assets/demos/meambo_live.png",
+        "assets/demos/meambo_p2.png"
+      ],
+      "liveUrl": "#projects",
+      "liveLabel": "Lihat Arsip Proyek",
+      "role": "Web Developer",
+      "team": "Proyek Kelurahan Tipulu",
+      "deliverables": "Web Portal · Informasi Layanan",
+      "specTag": "Arsip Proyek · Domain Offline",
+      "kpis": [
+        {
+          "value": "Arsip",
+          "label": "Domain saat ini offline",
+          "color": "#94A3B8"
+        },
+        {
+          "value": "Web",
+          "label": "Portal informasi warga",
+          "color": "#34D399"
+        },
+        {
+          "value": "Mobile",
+          "label": "Desain responsif",
+          "color": "#60A5FA"
+        },
+        {
+          "value": "2024",
+          "label": "Tahun pengerjaan",
+          "color": "#FBBF24"
+        }
+      ],
+      "challengeTitle": "Arsip Digitalisasi Informasi Warga",
+      "challengeBody": "Dirancang untuk membantu penyampaian informasi syarat administrasi dan pengumuman Kelurahan Tipulu. Disimpan sebagai arsip dokumentasi karya karena domain sudah tidak diperpanjang.",
+      "highlights": [
+        "Struktur informasi layanan surat yang ringkas",
+        "Desain ringan untuk perangkat mobile warga",
+        "Disimpan sebagai arsip riwayat pengembangan"
+      ],
+      "swatches": [
+        {
+          "hex": "#059669",
+          "token": "gov.emerald"
+        },
+        {
+          "hex": "#064E3B",
+          "token": "gov.deep"
+        },
+        {
+          "hex": "#F4F7F6",
+          "token": "gov.surface"
+        },
+        {
+          "hex": "#0F1F1A",
+          "token": "gov.ink"
+        },
+        {
+          "hex": "#F59E0B",
+          "token": "gov.amber"
+        }
+      ],
+      "deliverableSummary": "Tersimpan di bagian arsip proyek karena domain meambo.id saat ini sudah tidak aktif."
+    }
+  ],
+  "experience": [
+    {
+      "code": "UH",
+      "gradient": "linear-gradient(135deg, #0EA5E9, #1E3A8A)",
+      "role": "Asisten Dosen Algoritma Pemrograman",
+      "company": "Universitas Halu Oleo",
+      "period": "2 Tahun (2024 – 2026)",
+      "current": true,
+      "summary": "Membimbing praktikum mahasiswa Ilmu Komputer pada mata kuliah Algoritma Pemrograman, logika pemecahan masalah, dan dasar C++."
+    },
+    {
+      "code": "IK",
+      "gradient": "linear-gradient(135deg, #10B981, #064E3B)",
+      "role": "Mahasiswa S1 Ilmu Komputer",
+      "company": "Universitas Halu Oleo",
+      "period": "2023 – Sekarang",
+      "current": true,
+      "summary": "Fokus mendalami pemrograman web, sistem pakar, kecerdasan buatan (NLP), dan pengembangan proyek open-source di GitHub."
+    },
+    {
+      "code": "M1",
+      "gradient": "linear-gradient(135deg, #F59E0B, #78350F)",
+      "role": "Dewan Ambalan",
+      "company": "MAN 1 Muna",
+      "period": "2022 – 2023",
+      "current": false,
+      "summary": "Aktif dalam kepengurusan organisasi pramuka sekolah dan kegiatan Perkemahan PPMP Sulawesi Tenggara."
+    }
+  ],
+  "skills": [
+    {
+      "title": "Web & Frontend",
+      "accent": "#60A5FA",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Laravel Blade",
+        "React",
+        "Tailwind CSS",
+        "UI/UX Design"
+      ]
+    },
+    {
+      "title": "Backend & AI",
+      "accent": "#C084FC",
+      "items": [
+        "PHP",
+        "Python",
+        "Flask",
+        "C++",
+        "SQLite / MySQL",
+        "NLP & LLM",
+        "Certainty Factor"
+      ]
+    },
+    {
+      "title": "Tools & Workflow",
+      "accent": "#34D399",
+      "items": [
+        "Git & GitHub",
+        "Vercel",
+        "GitHub Pages",
+        "WSL2 (Ubuntu)",
+        "Jupyter Notebook",
+        "Figma"
+      ]
+    }
+  ],
+  "skillMeters": [
+    {
+      "name": "HTML5 & CSS3",
+      "level": 95,
+      "color": "#38BDF8"
+    },
+    {
+      "name": "UI / UX Design",
+      "level": 90,
+      "color": "#C084FC"
+    },
+    {
+      "name": "JavaScript / Web",
+      "level": 88,
+      "color": "#FBBF24"
+    },
+    {
+      "name": "Laravel / PHP",
+      "level": 85,
+      "color": "#F87171"
+    },
+    {
+      "name": "Python & Flask / AI",
+      "level": 82,
+      "color": "#34D399"
+    },
+    {
+      "name": "React & Tailwind CSS",
+      "level": 80,
+      "color": "#60A5FA"
+    }
+  ],
+  "certificates": [
+    {
+      "id": "cert-tekken",
+      "title": "Juara 2 Turnamen Tekken 8",
+      "issuer": "Kompetisi Esports Tekken 8",
+      "year": "2025",
+      "category": "Esports & Prestasi",
+      "summary": "Meraih peringkat Juara 2 dalam kompetisi resmi Tekken 8 menggunakan karakter utama Hwoarang.",
+      "image": "image/Tekken.jpg",
+      "accent": "#F87171"
+    },
+    {
+      "id": "cert-astra",
+      "title": "Astra Bincang Inspiratif",
+      "issuer": "PT Astra International Tbk",
+      "year": "2024",
+      "category": "Seminar & Nasional",
+      "summary": "Peserta aktif forum diskusi kepemimpinan muda, inovasi teknologi, dan kesiapan karier bersama Astra.",
+      "image": "image/Astra.jpg",
+      "accent": "#60A5FA"
+    },
+    {
+      "id": "cert-mh",
+      "title": "Seminar Mental Health",
+      "issuer": "Edukasi Kesehatan Mental",
+      "year": "2024",
+      "category": "Seminar & Nasional",
+      "summary": "Mengikuti seminar kesadaran kesehatan mental mahasiswa — ikut menginspirasi pengerjaan proyek We Care You.",
+      "image": "image/mh.jpg",
+      "accent": "#FB7185"
+    },
+    {
+      "id": "cert-kwu",
+      "title": "Kewirausahaan Era Disrupsi",
+      "issuer": "Tumbuh dan Tangguh di Era Disrupsi",
+      "year": "2023",
+      "category": "Seminar & Nasional",
+      "summary": "Pelatihan kewirausahaan digital dan inovasi produk bagi mahasiswa di era disrupsi teknologi.",
+      "image": "image/kwu.jpg",
+      "accent": "#FBBF24"
+    },
+    {
+      "id": "cert-juz",
+      "title": "Sertifikat Hafalan Al-Qur'an Juz 30",
+      "issuer": "Program Tahfidz",
+      "year": "2023",
+      "category": "Akademik & Keagamaan",
+      "summary": "Menyelesaikan hafalan Al-Qur'an Juz 30 (Juz 'Amma) dengan kelulusan resmi.",
+      "image": "image/juz.jpg",
+      "accent": "#34D399"
+    },
+    {
+      "id": "cert-ppmp",
+      "title": "Perkemahan PPMP Sulawesi Tenggara",
+      "issuer": "Gerakan Pramuka Sultra",
+      "year": "2022",
+      "category": "Kepemimpinan",
+      "summary": "Berpartisipasi dalam Perkemahan Pendidikan Menengah Pramuka (PPMP) tingkat Provinsi Sulawesi Tenggara.",
+      "image": "image/ppmp.jpg",
+      "accent": "#C084FC"
+    },
+    {
+      "id": "cert-ec",
+      "title": "English Camp Season V",
+      "issuer": "Program Bahasa Inggris Intensif",
+      "year": "2021",
+      "category": "Akademik & Keagamaan",
+      "summary": "Menyelesaikan program pelatihan komunikasi bahasa Inggris intensif English Camp Season V.",
+      "image": "image/English_Camp.jpg",
+      "accent": "#38BDF8"
+    }
+  ],
+  "modules": [
+    {
+      "id": "mod-forum-belajar",
+      "title": "Forum Belajar — Platform Modul & Tugas (ADPL)",
+      "tag": "WEB APP · LIVE LOKAL",
+      "type": "Web Portal",
+      "url": "Modul/index.html",
+      "secondaryUrl": "Modul/tugas.html",
+      "secondaryLabel": "Halaman Tugas ↗",
+      "image": "assets/demos/modul_home.png",
+      "summary": "Platform pembelajaran online interaktif buatan kelompok ADPL (Beranda, Katalog Modul HTML/CSS/UI-UX/DB, dan Sistem Pengumpulan Tugas).",
+      "accent": "#38BDF8"
+    },
+    {
+      "id": "mod-pbo-pdf",
+      "title": "Modul STI: Pemrograman Berorientasi Objek (PDF)",
+      "tag": "PDF MODUL · KULIAH STI",
+      "type": "Dokumen PDF",
+      "url": "image/Modul_STI_Pemrograman_Berorientasi_Objek.pdf",
+      "secondaryUrl": "Modul/modul.html",
+      "secondaryLabel": "Lihat Katalog Modul ↗",
+      "image": "assets/demos/modul_list.png",
+      "summary": "Modul referensi perkuliahan Pemrograman Berorientasi Objek (OOP) dalam format PDF siap baca dan unduh langsung.",
+      "accent": "#34D399"
+    },
+    {
+      "id": "mod-classic-cv",
+      "title": "Arsip CV Digital Klasik & Versi Retro",
+      "tag": "ARSIP · VERSI SEBELUMNYA",
+      "type": "Halaman Arsip",
+      "url": "portfolio.html",
+      "secondaryUrl": "Projek%20Dinamis%20Portofolio/index.html",
+      "secondaryLabel": "Versi Retro Arcade ↗",
+      "image": "assets/demos/retro_portfolio.png",
+      "summary": "Versi klasik CV Digital Muhammad Syahrul Mubarak (portfolio.html) serta arsip prototipe Portofolio Dinamis Retro sebelumnya.",
+      "accent": "#C084FC"
+    }
+  ],
+  "articles": [
+    {
+      "id": "asisten-dosen-uho",
+      "featured": true,
+      "tag": "KAMPUS · UHO KENDARI · 2025",
+      "category": "Akademik & Coding",
+      "accent": "#60A5FA",
+      "accentBg": "rgba(59, 130, 246, 0.18)",
+      "accentBorder": "rgba(96, 165, 250, 0.35)",
+      "title": "Catatan 2 Tahun Menjadi Asisten Dosen Algoritma Pemrograman di UHO",
+      "summary": "Pengalaman dua tahun membimbing praktikum mahasiswa memahami dasar percabangan, perulangan, hingga logika C++.",
+      "image": "assets/demos/modul_tugas.png",
+      "content": [
+        "Menjadi Asisten Dosen Algoritma Pemrograman selama 2 tahun di Universitas Halu Oleo mengajarkan bahwa memahami sintaks bahasa seperti C++ atau Python jauh lebih mudah ketika pola berpikir algoritmiknya sudah jelas.",
+        "Alih-alih langsung menulis kode panjang, kami membiasakan memecah persoalan menjadi alur input–proses–output yang runtut serta mendampingi mahasiswa mengevaluasi logika program secara bertahap."
+      ]
+    },
+    {
+      "id": "eksperimen-ai-github",
+      "featured": false,
+      "tag": "AI & GITHUB · 2026",
+      "category": "Eksperimen Proyek",
+      "accent": "#34D399",
+      "accentBg": "rgba(16, 185, 129, 0.18)",
+      "accentBorder": "rgba(52, 211, 153, 0.32)",
+      "title": "Eksperimen AI & Sistem Cerdas di Repositori GitHub",
+      "summary": "Dari Rekomendasi UKM berbasis NLP/Gemini, Sistem Pakar CertiLap (Certainty Factor), hingga pencarian dokumen berbasis suara.",
+      "image": "assets/demos/rekomendasi_ukm_live.png",
+      "content": [
+        "Sebagian besar proyek di GitHub @Syahrrulll berangkat dari masalah nyata di sekitar kampus: mulai dari membantu mahasiswa memilih UKM lewat NLP & Gemini LLM hingga pencarian dokumen administrasi menggunakan Speech-to-Text dan Cosine Similarity.",
+        "Pendekatan membangun langsung dan merilisnya ke GitHub atau Vercel membantu saya belajar end-to-end mulai dari perancangan data sampai antarmuka pengguna."
+      ]
+    },
+    {
+      "id": "dari-gamer-ke-fullstack",
+      "featured": false,
+      "tag": "GAMING & KODE · 2025",
+      "category": "Gaming & Craft",
+      "accent": "#F87171",
+      "accentBg": "rgba(239, 68, 68, 0.18)",
+      "accentBorder": "rgba(248, 113, 113, 0.32)",
+      "title": "Dari Kompetitif Tekken 8 & MLBB ke Membangun Mini Games Web",
+      "summary": "Bagaimana pengalaman bermain game kompetitif melatih kepekaan terhadap respons tombol dan rasa kontrol pada antarmuka web.",
+      "image": "image/Tekken.jpg",
+      "content": [
+        "Bermain Tekken 8 (meraih Juara 2 di 2025 dengan Hwoarang) dan Mobile Legends (Mythic Immortal) membuat saya peka terhadap timing, feedback visual, dan respons kontrol.",
+        "Hal itu ikut saya terapkan pada 3 mini game Canvas (Snake, Tetris, Flappy Neon) yang bisa langsung dimainkan di menu Tools & Arcade."
+      ]
+    }
+  ],
+  "resume": {
+    "en": {
+      "fileName": "Muhammad_Syahrul_Mubarak_CV_2026.pdf",
+      "updated": "Updated Dec 2026",
+      "roleLine": "Computer Science Student · Web & AI Developer",
+      "contactRight": "syahrulmubarak739@gmail.com  ·  syahrrulll.github.io\nKendari, Southeast Sulawesi (GMT+8)  ·  github.com/Syahrrulll",
+      "summaryLabel": "PROFILE SUMMARY",
+      "summaryText": "Computer Science undergraduate at Halu Oleo University with 2 years of experience as a Programming Algorithms Teaching Assistant. Focused on full-stack web development (Laravel, Python Flask, JavaScript) and applied intelligent systems (NLP, Certainty Factor expert systems, Speech-to-Text).",
+      "expLabel": "TEACHING, PROJECT & ORGANIZATION EXPERIENCE",
+      "jobs": [
+        {
+          "title": "Programming Algorithms Teaching Assistant — Halu Oleo University",
+          "date": "2024 – 2026 (2 Years)",
+          "bullets": [
+            "Guided Computer Science students in hands-on algorithm labs covering control flow, data structures, problem decomposition, and C++ programming.",
+            "Assisted lecturers with lab module delivery, code review sessions, and practical exam evaluation across 4 academic semesters."
+          ]
+        },
+        {
+          "title": "Web & Intelligent Systems Developer — Independent & Academic Projects",
+          "date": "2023 – Present",
+          "bullets": [
+            "Built CertiLap (Certainty Factor laptop diagnostic expert system), UHO AI UKM Recommender (NLP & Gemini LLM), and voice-based document search (Speech-to-Text & Cosine Similarity).",
+            "Developed My Story Book (React + Capacitor Android & Electron app), Library Book, Literise, We Care You, and Kasir Bulutangkis (Python Flask) across 28 public GitHub repositories."
+          ]
+        },
+        {
+          "title": "Dewan Ambalan — MAN 1 Muna",
+          "date": "2022 – 2023",
+          "bullets": [
+            "Active in school scouting board leadership and regional PPMP Southeast Sulawesi camp activities."
+          ]
+        }
+      ],
+      "eduLabel": "EDUCATION",
+      "eduTitle": "S1 Ilmu Komputer — Universitas Halu Oleo (UHO)",
+      "eduSub": "Kendari, Sulawesi Tenggara (2023 – Present)\nMAN 1 Muna (2020 – 2023)",
+      "awardsLabel": "CERTIFICATES & ACHIEVEMENTS",
+      "awards": [
+        "2nd Place — Tekken 8 Tournament (2025)",
+        "Astra Bincang Inspiratif & Mental Health Seminar (2024)",
+        "Entrepreneurship Seminar & Juz 30 Qur'an Memorization (2023)",
+        "PPMP Southeast Sulawesi (2022) & English Camp Season V (2021)"
+      ],
+      "stackLabel": "TECHNICAL SKILLS",
+      "stackLines": [
+        "Languages: C++, Python, PHP, JavaScript, SQL",
+        "Web & Frameworks: HTML5, CSS3, Laravel (Blade), Flask, React, Tailwind CSS",
+        "Core Areas & Tools: Algorithms, Expert Systems (CF), NLP, Git, GitHub, Vercel, WSL2"
+      ]
+    },
+    "id": {
+      "fileName": "Muhammad_Syahrul_Mubarak_CV_2026_ID.pdf",
+      "updated": "Diperbarui Des 2026",
+      "roleLine": "Mahasiswa S1 Ilmu Komputer · Web & AI Developer",
+      "contactRight": "syahrulmubarak739@gmail.com  ·  syahrrulll.github.io\nKendari, Sulawesi Tenggara (WITA)  ·  github.com/Syahrrulll",
+      "summaryLabel": "PROFIL SINGKAT",
+      "summaryText": "Mahasiswa S1 Ilmu Komputer Universitas Halu Oleo dengan pengalaman 2 tahun sebagai Asisten Dosen Algoritma Pemrograman. Berfokus pada pengembangan aplikasi web (Laravel, Python Flask, JavaScript) serta penerapan sistem cerdas (NLP, Sistem Pakar Certainty Factor, dan pencarian dokumen berbasis suara).",
+      "expLabel": "PENGALAMAN MENGAJAR, PROYEK & ORGANISASI",
+      "jobs": [
+        {
+          "title": "Asisten Dosen Algoritma Pemrograman — Universitas Halu Oleo",
+          "date": "2024 – 2026 (2 Tahun)",
+          "bullets": [
+            "Membimbing praktikum mahasiswa Ilmu Komputer dalam dasar algoritma, struktur kontrol, pemecahan masalah, dan pemrograman C++.",
+            "Mendampingi jalannya asistensi kode, koreksi tugas praktikum, serta evaluasi ujian laboratorium selama 4 semester (2 tahun)."
+          ]
+        },
+        {
+          "title": "Pengembang Aplikasi Web & Sistem Cerdas — Proyek GitHub (@Syahrrulll)",
+          "date": "2023 – Sekarang",
+          "bullets": [
+            "Membangun Sistem Pakar CertiLap (Certainty Factor), Rekomendasi UKM UHO berbasis NLP & Gemini LLM, serta pencarian berkas berbasis suara (Speech-to-Text & Cosine Similarity).",
+            "Mengembangkan aplikasi My Story Book (React + Capacitor Android & Desktop), Library Book, Literise, We Care You, dan aplikasi POS Kasir Bulutangkis (Python Flask)."
+          ]
+        },
+        {
+          "title": "Dewan Ambalan — MAN 1 Muna",
+          "date": "2022 – 2023",
+          "bullets": [
+            "Aktif dalam kepengurusan organisasi kepramukaan sekolah serta kegiatan Perkemahan PPMP tingkat Provinsi Sulawesi Tenggara."
+          ]
+        }
+      ],
+      "eduLabel": "PENDIDIKAN",
+      "eduTitle": "S1 Ilmu Komputer — Universitas Halu Oleo (UHO)",
+      "eduSub": "Kendari, Sulawesi Tenggara (2023 – Sekarang)\nMAN 1 Muna (2020 – 2023)",
+      "awardsLabel": "SERTIFIKAT & PENCAPAIAN",
+      "awards": [
+        "Juara 2 Turnamen Tekken 8 (2025)",
+        "Astra Bincang Inspiratif & Seminar Mental Health (2024)",
+        "Seminar Kewirausahaan & Sertifikat Hafalan Qur'an Juz 30 (2023)",
+        "Perkemahan PPMP Sultra (2022) & English Camp Season V (2021)"
+      ],
+      "stackLabel": "KEAHLIAN TEKNIS",
+      "stackLines": [
+        "Bahasa Pemrograman: C++, Python, PHP, JavaScript, SQL",
+        "Web & Framework: HTML5, CSS3, Laravel (Blade), Flask, React, Tailwind CSS",
+        "Bidang & Tools: Algoritma, Sistem Pakar (CF), NLP, Git, GitHub, Vercel, WSL2"
+      ]
+    }
+  },
+  "media": [
+    {
+      "id": "m-library-live",
+      "name": "LibraryBook (Screenshot Live)",
+      "url": "assets/demos/library_live.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-library-p2",
+      "name": "LibraryBook (Katalog Literatur)",
+      "url": "assets/demos/library_p2.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-ukm-live",
+      "name": "UHO AI Rekomendasi UKM (Live)",
+      "url": "assets/demos/rekomendasi_ukm_live.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-ukm-p2",
+      "name": "UHO AI Katalog UKM",
+      "url": "assets/demos/rekomendasi_ukm_p2.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-wecare-live",
+      "name": "WeCareYou (Screenshot Live)",
+      "url": "assets/demos/wecare_live.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-wecare-p2",
+      "name": "WeCareYou (Rekomendasi & Tips)",
+      "url": "assets/demos/wecare_p2.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-literise-live",
+      "name": "Literise (Screenshot Live)",
+      "url": "assets/demos/literise_live.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-literise-p2",
+      "name": "Literise (Arena Permainan)",
+      "url": "assets/demos/literise_p2.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-mystory-live",
+      "name": "My Story Book (Dark Dashboard)",
+      "url": "assets/demos/mystory_live.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-mystory-light",
+      "name": "My Story Book (Light Dashboard)",
+      "url": "assets/demos/mystory_light.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-mystory-timeline",
+      "name": "My Story Book (Arsip Cerita)",
+      "url": "assets/demos/mystory_timeline.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-modul-home",
+      "name": "Forum Belajar Beranda (Live)",
+      "url": "assets/demos/modul_home.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-modul-list",
+      "name": "Forum Belajar Katalog Modul",
+      "url": "assets/demos/modul_list.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-modul-tugas",
+      "name": "Forum Belajar Halaman Tugas",
+      "url": "assets/demos/modul_tugas.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-gh-certilap",
+      "name": "GitHub: CertiLap Sistem Pakar",
+      "url": "assets/demos/github_certilap.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-gh-certilap-p2",
+      "name": "GitHub: CertiLap Hasil Diagnosa",
+      "url": "assets/demos/github_certilap_p2.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-gh-cvai",
+      "name": "GitHub: CV AI Assistant",
+      "url": "assets/demos/github_cv_ai.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-gh-cvai-p2",
+      "name": "GitHub: CV AI Evaluasi ATS",
+      "url": "assets/demos/github_cv_ai_p2.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-gh-kasir",
+      "name": "GitHub: Kasir Bulutangkis Flask",
+      "url": "assets/demos/github_kasir.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-gh-kasir-p2",
+      "name": "GitHub: Kasir Bulutangkis Struk",
+      "url": "assets/demos/github_kasir_p2.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-gh-voice",
+      "name": "GitHub: Pencarian Berkas Suara",
+      "url": "assets/demos/github_voice_search.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-gh-voice-p2",
+      "name": "GitHub: Pencarian Suara Pipeline",
+      "url": "assets/demos/github_voice_search_p2.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-gh-assets",
+      "name": "GitHub: Smart Assets QR",
+      "url": "assets/demos/github_smart_assets.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-gh-assets-p2",
+      "name": "GitHub: Smart Assets Kartu QR",
+      "url": "assets/demos/github_smart_assets_p2.png",
+      "category": "Project",
+      "source": "builtin"
+    },
+    {
+      "id": "m-meambo-arch",
+      "name": "Meambo.id (Arsip)",
+      "url": "assets/demos/meambo_live.png",
+      "category": "Archive",
+      "source": "builtin"
+    },
+    {
+      "id": "m-meambo-p2",
+      "name": "Meambo.id (Panduan Layanan)",
+      "url": "assets/demos/meambo_p2.png",
+      "category": "Archive",
+      "source": "builtin"
+    },
+    {
+      "id": "m-retro-arch",
+      "name": "Arsip Portofolio Dinamis Retro",
+      "url": "assets/demos/retro_portfolio.png",
+      "category": "Archive",
+      "source": "builtin"
+    },
+    {
+      "id": "m-classic-arch",
+      "name": "Arsip CV Klasik (portfolio.html)",
+      "url": "assets/demos/classic_portfolio.png",
+      "category": "Archive",
+      "source": "builtin"
+    },
+    {
+      "id": "m-bg-studio",
+      "name": "Studio Room Backdrop",
+      "url": "assets/spatial/bg_studio.jpg",
+      "category": "Backdrop",
+      "source": "builtin"
+    },
+    {
+      "id": "m-bekron",
+      "name": "Personal Backdrop (bekron.png)",
+      "url": "image/bekron.png",
+      "category": "Backdrop",
+      "source": "builtin"
+    },
+    {
+      "id": "m-profil-real",
+      "name": "Foto Profil Utama (profil.jpg)",
+      "url": "image/profil.jpg",
+      "category": "Portrait",
+      "source": "builtin"
+    },
+    {
+      "id": "m-av-github",
+      "name": "Avatar GitHub (@Syahrrulll)",
+      "url": "assets/avatars/github.jpg",
+      "category": "Portrait",
+      "source": "builtin"
+    },
+    {
+      "id": "m-av-linkedin",
+      "name": "Avatar LinkedIn",
+      "url": "assets/avatars/linkedin.jpg",
+      "category": "Portrait",
+      "source": "builtin"
+    },
+    {
+      "id": "m-av-youtube",
+      "name": "Avatar YouTube",
+      "url": "assets/avatars/youtube.jpg",
+      "category": "Portrait",
+      "source": "builtin"
+    },
+    {
+      "id": "m-av-tiktok",
+      "name": "Avatar TikTok",
+      "url": "assets/avatars/tiktok.jpg",
+      "category": "Portrait",
+      "source": "builtin"
+    },
+    {
+      "id": "m-av-discord",
+      "name": "Avatar Discord",
+      "url": "assets/avatars/discord.png",
+      "category": "Portrait",
+      "source": "builtin"
+    },
+    {
+      "id": "m-av-steam",
+      "name": "Avatar Steam (Kristo)",
+      "url": "assets/avatars/steam.jpg",
+      "category": "Portrait",
+      "source": "builtin"
+    },
+    {
+      "id": "m-av-saweria",
+      "name": "Avatar Saweria",
+      "url": "assets/avatars/saweria.jpg",
+      "category": "Portrait",
+      "source": "builtin"
+    },
+    {
+      "id": "m-tekken",
+      "name": "Sertifikat Tekken 8 Juara 2",
+      "url": "image/Tekken.jpg",
+      "category": "Certificate",
+      "source": "builtin"
+    },
+    {
+      "id": "m-astra",
+      "name": "Sertifikat Astra Inspiratif",
+      "url": "image/Astra.jpg",
+      "category": "Certificate",
+      "source": "builtin"
+    },
+    {
+      "id": "m-mh",
+      "name": "Sertifikat Mental Health",
+      "url": "image/mh.jpg",
+      "category": "Certificate",
+      "source": "builtin"
+    },
+    {
+      "id": "m-kwu",
+      "name": "Sertifikat Kewirausahaan",
+      "url": "image/kwu.jpg",
+      "category": "Certificate",
+      "source": "builtin"
+    },
+    {
+      "id": "m-juz",
+      "name": "Sertifikat Hafalan Juz 30",
+      "url": "image/juz.jpg",
+      "category": "Certificate",
+      "source": "builtin"
+    },
+    {
+      "id": "m-ppmp",
+      "name": "Sertifikat PPMP Sultra",
+      "url": "image/ppmp.jpg",
+      "category": "Certificate",
+      "source": "builtin"
+    },
+    {
+      "id": "m-ec",
+      "name": "Sertifikat English Camp V",
+      "url": "image/English_Camp.jpg",
+      "category": "Certificate",
+      "source": "builtin"
+    }
+  ],
+  "admin": {
+    "passHash": "",
+    "hint": "Default passcode awal: syahrul2026 (segera ubah di Pengaturan Admin)"
+  }
+}
