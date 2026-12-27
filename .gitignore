@@ -3,3 +3,14 @@
 *.rar
 next-portfolio/
 
+
+# --- tambahan audit README ---
+node_modules/
+dist/
+build/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+syahrul-portfolio/.next/
